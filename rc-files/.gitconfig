@@ -1,0 +1,10 @@
+[user]
+	name = "Eric Barsalou"
+	email = "ebarsalou@scalacomputing.com"
+
+[core]
+	excludesFile = ~/.gitignore
+	commentChar = ";"
+
+[url "git@github.com:"]
+	insteadOf = https://github.com/

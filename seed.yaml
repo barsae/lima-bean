@@ -1,0 +1,11 @@
+minimumLimaVersion: 2.0.0
+
+base:
+  - template:_images/ubuntu-24.04
+
+cpus: 10
+memory: 4GiB
+disk: 100GiB
+
+ssh:
+  forwardAgent: true
